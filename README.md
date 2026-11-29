@@ -1,7 +1,14 @@
-
 # ConstruPro
 
 **Portal B2B de compras para construção civil.**
+
+## Equipe
+
+- Mariana Almeida da Costa — Dashboard (líder)
+- Allan Dantas — Histórico de pedidos
+- Arthur Valões Amorim de Alencar Leite — Catálogo
+- Tales Vitor dos Santos Silva — Minha Empresa
+- Everton Fernandes Santana da Silva — Solicitação de compra
 
 ## Tecnologias
 
@@ -13,15 +20,11 @@
 
 Instale as dependências:
 
-```bash
-npm install
-```
+    npm install
 
 Inicie o servidor de desenvolvimento:
 
-```bash
-npm run dev
-```
+    npm run dev
 
 O Vite mostrará no terminal o endereço local para abrir a aplicação no navegador.
 
@@ -34,4 +37,6 @@ O Vite mostrará no terminal o endereço local para abrir a aplicação no naveg
 
 ## Estado atual
 
-O menu lateral está implementado com navegação entre as cinco rotas existentes. O conteúdo interno das telas será desenvolvido pela equipe.
+O menu lateral está implementado com navegação entre as cinco rotas existentes.
+Na main já estão: Minha Empresa, Solicitação de compra, Dashboard e Catálogo.
+Histórico de pedidos segue em desenvolvimento na branch do responsável.
