@@ -38,5 +38,4 @@ O Vite mostrará no terminal o endereço local para abrir a aplicação no naveg
 ## Estado atual
 
 O menu lateral está implementado com navegação entre as cinco rotas existentes.
-Na main já estão: Minha Empresa, Solicitação de compra, Dashboard e Catálogo.
-Histórico de pedidos segue em desenvolvimento na branch do responsável.
+Na main já estão: Minha Empresa, Solicitação de compra, Dashboard, Catálogo e Histórico de pedidos.
